@@ -1,0 +1,10 @@
+{
+    "display_name": "TT 同步悬浮球",
+    "loading_order": 100,
+    "js": "index.js",
+    "css": "style.css",
+    "author": "ichiko00",
+    "version": "1.0.0",
+    "requires": [],
+    "optional": []
+}
